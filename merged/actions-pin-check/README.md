@@ -82,6 +82,6 @@ Check that the SHA you paste is a commit you trust before you rely on it; the to
 ## Related
 
 - [OpenVuln CVE Scanner](https://apify.com/johnveds15/openvuln-cve-scanner) on Apify (paid, per use): queries the NIST NVD for recent CVEs by product or keyword and returns one row per CVE.
-- [AI App Secrets Scanner](https://gumroad.com/l/dnkrjd) on Gumroad: a browser tool that checks pasted code for leaked keys.
-- [pdfguard](https://gumroad.com/l/gvvcsh) on Gumroad (US$19): a Python tool that looks for hidden text in PDFs before an LLM reads them.
+- [AI App Secrets Scanner](https://gumroad.com/l/dnkrjd?utm_source=github&utm_medium=readme&utm_campaign=gha-pin-check) on Gumroad: a browser tool that checks pasted code for leaked keys.
+- [pdfguard](https://gumroad.com/l/gvvcsh?utm_source=github&utm_medium=readme&utm_campaign=gha-pin-check) on Gumroad (US$19): a Python tool that looks for hidden text in PDFs before an LLM reads them.
 - [modelscan-lite](https://github.com/MegaStretch23/modelscan-lite): a separate open-source Python CLI that scans downloaded AI model files. Different tool, same author.
